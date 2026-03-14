@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Action Movies</title>
+    <style>
+        
+        
+        body {
+            margin: 0;
+            display: flex;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #050505;
+            color: white;
+            
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 130px; 
+            background-color: #111;
+            padding: 20px;
+           
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            border-right: 1px solid #222;
+        }
+
+        header h2 {
+            font-size: 18px;
+            color: #ff9800;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            padding: 12px 0;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+            padding-left: 5px;
+        }
+
+        .main-content {
+            flex: 1; 
+            padding: 30px;
+            
+            min-height: 100vh;
+        }
+
+        .movie-container {
+            display: grid;
+            
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .movie-card {
+            background-color: #111;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, border-color 0.3s;
+            text-decoration: none;
+        }
+
+        
+        .movie-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff9800;
+        }
+
+        .movie-card img {
+            width: 100%;
+            
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 12px;
+            background: linear-gradient(to top, #000, transparent);
+        }
+
+        .movie-card h3 {
+            font-size: 14px;
+            margin: 0 0 5px 0;
+            color: #eee;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .movie-card p {
+            font-size: 13px;
+            margin: 0;
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        
+        .movie-container a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>🎬 Cinema</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="action.html" style="color:white; font-weight:bold;">Action</a>
+            <a href="comedy.html">Comedy</a>
+            <a href="horror.html">Horror</a>
+        </nav>
+    </header>
+    <div class="main-content">
+        <h3 style="margin-top: 0;">🔥 Top Action Movies</h3>
+        <section class="movie-container">
+            <a href="salaar.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BNTU0ZjYxOWItOWViMC00YWVlLWJlMGUtZjc1YWU0NTlhY2ZhXkEyXkFqcGc@._V1_.jpg">
+                <div class="card-info">
+                    <h3>Salaar</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="kgf.html">
+            <div class="movie-card">
+                <img src="https://4.bp.blogspot.com/-wltpacXvjDQ/W-RYuNnF_9I/AAAAAAAApJA/AThbWbbGNMoLpEn5PgWr8WN4_Lq1LFXoACLcBGAs/s1600/KGF-Poster-8.jpg">
+                <div class="card-info">
+                    <h3>KGF Chapter 1</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="devara.html">
+            <div class="movie-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.2RopPhSr3gKRFtTp8vfk3AHaLH?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Devara</h3>
+                    <p>4.8</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="leo.html">
+            <div class="movie-card">
+                <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f11364163018057.63df1e3d9e74b.jpg">
+                
+                <div class="card-info">
+                    <h3>Leo</h3>
+                    <p>4.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="baahubhali.html">
+            <div class="movie-card">
+                <img src="https://flxt.tmsimg.com/assets/p11546593_p_v8_af.jpg">
+                <div class="card-info">
+                    <h3>Baahubali: The Beginning</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>    
+
+            <a href="dasara.html">
+            <div class="movie-card">
+                <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/dasara-et00316318-1679638362.jpg">
+                <div class="card-info">
+                    <h3>Dasara</h3>
+                    <p>4.2</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="hit3.html">
+            <div class="movie-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.7JsRyrs9Ld7JIEuERnaSowHaJQ?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Hit 3</h3>
+                    <p>4.5</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="syeraanarasimhareddy.html">
+            <div class="movie-card">
+                <img src="https://assets.gadgets360cdn.com/pricee/assets/product/202205/Sye-Raa-Narasimha-Reddy-poster_1652806496.jpg">
+                <div class="card-info">
+                    <h3>Sye Raa Narasimha Reddy</h3>
+                    <p>4.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="gabbarsingh.html">
+            <div class="movie-card">
+                <img src="https://1.bp.blogspot.com/-g_EMXU9hPic/T4uSszqg9bI/AAAAAAAAn1o/XCEPO8GgpPw/s1600/Gabbar+Singh+Movie+Posters+Mycineworld+Com+(2).JPG">
+                <div class="card-info">
+                    <h3>Gabbar Singh</h3>
+                    <p>4.5</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="dhruva.html">
+            <div class="movie-card">
+                <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/4c58c044912715.584839a24cec2.jpg">
+                <div class="card-info">
+                    <h3>Dhruva</h3>
+                    <p>4.5</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="businessman.html">
+            <div class="movie-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.nIMFAkCYKoYgMy-cCl_14gHaKf?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Businessman</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>
+
+             <a href="ismartshankar.html">
+            <div class="movie-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.-S9FJbShpz-jBMjnOL_oHAHaLH?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Ismart Shankar</h3>
+                    <p>4.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="og.html">
+            <div class="movie-card">
+                <img src="https://wallpapercave.com/wp/wp15523803.jpg">
+                <div class="card-info">
+                    <h3>OG</h3>
+                    <p>4.2</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="saaho.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BYmNlM2NkNzEtODAwOS00MTFjLTljODAtNjJjODdhZjI5MGYzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+                <div class="card-info">
+                    <h3>Saaho</h3>
+                    <p>4.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="dhurandhar.html">
+            <div class="movie-card">
+                <img src="https://assetscdn1.paytm.com/images/cinema/Dhurandhar_Poster-a9676ae0-5a61-11f0-b109-2d6716fa40ab.jpg?format=webp">
+                <div class="card-info">
+                    <h3>Dhurandhar</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>
+
+            <a href="animal.html">
+            <div class="movie-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.NVvJErZHeVBrFA_Xg8BZNAHaLH?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Animal</h3>
+                    <p>5.0</p>
+                </div>
+            </div>
+            </a>
+
+            
+
+            
+            
+
+            </section>
+    </div>
+</body>
+</html>

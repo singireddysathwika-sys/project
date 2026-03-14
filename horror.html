@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Action Movies</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #050505;
+            color: white;
+           
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 130px; 
+            background-color: #111;
+            padding: 20px;
+            
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            border-right: 1px solid #222;
+        }
+
+        header h2 {
+            font-size: 18px;
+            color: #ff9800;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            padding: 12px 0;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+            padding-left: 5px;
+        }
+
+        .main-content {
+            flex: 1; 
+            padding: 30px;
+            
+            min-height: 100vh;
+        }
+
+        .movie-container {
+            display: grid;
+            
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .movie-card {
+            background-color: #111;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, border-color 0.3s;
+            text-decoration: none;
+        }
+
+        
+        .movie-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff9800;
+        }
+
+        .movie-card img {
+            width: 100%;
+            
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 12px;
+            background: linear-gradient(to top, #000, transparent);
+        }
+
+        .movie-card h3 {
+            font-size: 14px;
+            margin: 0 0 5px 0;
+            color: #eee;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .movie-card p {
+            font-size: 13px;
+            margin: 0;
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        
+        .movie-container a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>🎬 Cinema</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="action.html" style="color:white; font-weight:bold;">Action</a>
+            <a href="comedy.html">Comedy</a>
+            <a href="horror.html">Horror</a>
+        </nav>
+    </header>
+
+
+<div class="main-content">
+    <h3 style="margin-top: 0;">👻 Horror</h3>
+    <section class="movie-container">
+        <a href="virupaksha.html" >
+        <div class="movie-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.bKghs4ZA1saN4_hDCoVqVgHaKX?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Virupaksha</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="masooda.html" >
+        <div class="movie-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.2dghEkXTyoq5JM5xiIWTVAHaLH?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Masooda</h3>
+                <p>4.3</p>
+            </div>
+        </div>
+        </a>
+        <a href="arundhati.html" >
+        <div class="movie-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.56L8ctPp6bEj1_YNO0Bg3gHaKr?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Arundhati</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="gruham.html" >
+        <div class="movie-card">
+            <img src="https://assets-in.bmscdn.com/iedb/movies/images/extra/vertical_logo/mobile/thumbnail/xxlarge/gruham-et00062927-28-04-2021-11-11-43.jpg">
+            <div class="card-info">
+                <h3>Gruham</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="kanchana.html" >
+        <div class="movie-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.wn245uQgCn8L5kqbd6vX5QAAAA?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Kanchana</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="bhaagamathie.html" >
+        <div class="movie-card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.u7i_W1yNOvqIHvyqe1INXAHaKe?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Bhaagamathie</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="anandabrahmo.html" >
+        <div class="movie-card">
+            <img src="https://a.ltrbxd.com/resized/film-poster/4/0/2/8/8/8/402888-anando-brahma-0-230-0-345-crop.jpg?v=f3ea6d8291">
+            <div class="card-info">
+                <h3>Ananda Brahmo</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="pishachi.html" >
+        <div class="movie-card">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.yIwha2Fq8xZ_OdGbAa6CHQAAAA?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Pishachi</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="ekkadikipothavuchinnavada.html" >
+        <div class="movie-card">
+            <img src="https://image3.mouthshut.com/images/imagesp/925868488s.jpg">
+            <div class="card-info">
+                <h3>Ekkadiki Pothavu Chinnavada</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="kishkindhapuri.html" >
+        <div class="movie-card">
+            <img src="https://m.media-amazon.com/images/M/MV5BZDdmOWZmZjMtOTMyYS00ZGFiLTg0ZTktMGI0YzI4ZmQzM2M1XkEyXkFqcGc@._V1_.jpg">
+            <div class="card-info">
+                <h3>Kishkindhapuri</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="rajugarigadhi.html" >
+        <div class="movie-card">
+            <img src="https://images.justwatch.com/poster/141964293/s718/raju-gari-gadhi.%7Bformat%7D">
+            <div class="card-info">
+                <h3>Raju Gari Gadhi</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+        <a href="pindam.html" >
+        <div class="movie-card">
+            <img src="https://images.filmibeat.com/img/popcorn/movie_posters/pindam-20231207131114-22426.jpg">
+            <div class="card-info">
+                <h3>Pindam</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+         <a href="kashmora.html" >
+        <div class="movie-card">
+            <img src="https://www.indiaherald.com/ImageStore/images/movies/movies-wallpapers/KASHMORA-Movie-first-look-Posters--Stills5.jpg">
+            <div class="card-info">
+                <h3>Kashmora</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+         <a href="kanchana2.html" >
+        <div class="movie-card">
+            <img src="https://play-lh.googleusercontent.com/VyW1INvoCFozCZtcSl8oe6bOclfD-2Lj0aGm1V-zk9VH_2mdvoI3LgcLkuo6uINrlaHy">
+            <div class="card-info">
+                <h3>Kanchana 2</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+         <a href="chandramukhi.html" >
+        <div class="movie-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.iUGAxn9aJXi4wEYfr_fP9QAAAA?pid=Api&P=0&h=180">
+            <div class="card-info">
+                <h3>Chandramukhi</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+         <a href="kanchana3.html" >
+        <div class="movie-card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.-5m_XlxkqCOio0uLpg9nugHaKl?pid=Api&P=0&h=180.jpg">
+            <div class="card-info">
+                <h3>Kanchana 3</h3>
+                <p>4.6</p>
+            </div>
+        </div>
+        </a>
+
+
+    </section>
+</div>

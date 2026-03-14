@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telugu Movie Library</title>
+    <style>
+        #movieSearch {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 30px;
+            border-radius: 6px;
+            border: 1px solid #333;
+            background-color: #1a1a1a;
+            color: white;
+            font-size: 14px;
+            box-sizing: border-box; 
+            outline: none;
+        }
+
+        #movieSearch:focus {
+            border-color: #ff9800;
+        }
+        
+        body {
+            margin: 0;
+            display: flex;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #050505;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 130px; 
+            background-color: #111;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            border-right: 1px solid #222;
+        }
+
+        header h2 {
+            font-size: 18px;
+            color: #ff9800;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            padding: 12px 0;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+            padding-left: 5px;
+        }
+
+        .main-content {
+            flex: 1; 
+            padding: 30px;
+            min-height: 100vh;
+        }
+
+        .movie-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .movie-card {
+            background-color: #111;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, border-color 0.3s;
+            text-decoration: none;
+            height: 100%; /* Ensures all cards in a row are same height */
+        }
+
+        .movie-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff9800;
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 12px;
+            background: linear-gradient(to top, #000, transparent);
+        }
+
+        .movie-card h3 {
+            font-size: 14px;
+            margin: 0 0 5px 0;
+            color: #eee;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .movie-card p {
+            font-size: 13px;
+            margin: 0;
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        .movie-container a {
+            text-decoration: none;
+        }
+
+        /* "No Results" message styling */
+        #noResults {
+            display: none;
+            text-align: center;
+            color: #888;
+            margin-top: 50px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>🎬 Cinema</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="action.html">Action</a>
+            <a href="comedy.html">Comedy</a>
+            <a href="horror.html">Horror</a>
+        </nav>
+    </header>
+
+    <div class="main-content">
+        <input type="text" id="movieSearch" placeholder="Search for movies...">
+        
+        <section class="movie-container" id="movieContainer">
+            <a href="rrr.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.MgQUlkAWtm6_DL-pSz-NnAHaLH?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>RRR (2022)</h3>
+                        <p>⭐ 4.9</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="sarileruneekevvaru.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.o53gBW8JrxTzA3TMfoW39gHaKk?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>Sarileru Neekevvaru</h3>
+                        <p>⭐ 4.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="jersey.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.p_Q7rDv4MXHd-i0qrKzHIQAAAA?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>Jersey (2019)</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="hinanna.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.w119rc7AIXflxZX4_UvuhwHaMZ?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>Hi Nanna (2023)</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="sarrainodu.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.BzOFcluCEPNT4vEwBe4qrAHaKk?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>Sarrainodu (2016)</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="gunturkaaram.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.qTx_5SQzbWHfDi9O3arVUAHaKl?pid=Api&P=0&h=180">
+                    <div class="card-info">
+                        <h3>Guntur Kaaram</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="janathagarage.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.4LyIqssp14aYT4V_XsYb6AHaKf?pid=Api&P=0&h=180">
+                    <div class="card-info">
+                        <h3>Janatha Garage</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="saripodhasanivaaram.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://images.plex.tv/photo?size=large-1280&scale=1&url=https:%2F%2Fmetadata-static.plex.tv%2F7%2Fgracenote%2F78d0c5d4674b891124e8315b2ff0e310.jpg">
+                    <div class="card-info">
+                        <h3>Saripodha sanivaaram</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="jigris.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.vFqnvyWbIGUeLXeXOQyDdgAAAA?pid=Api&P=0&h=180.jpg">
+                    <div class="card-info">
+                        <h3>Jigris</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="kantara.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://images.justwatch.com/poster/332883551/s718/kantara-chapter-1.jpg">
+                    <div class="card-info">
+                        <h3>Kantara: chapter 1</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="hanuman.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://i.pinimg.com/736x/75/2d/29/752d29e9d9cb839a8fc8fb5acd064bad.jpg">
+                    <div class="card-info">
+                        <h3>Hanuman</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="pushpa2.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/original/gpNcQfQ4YGtFwEcrjcK9HxVM2KF.jpg">
+                    <div class="card-info">
+                        <h3>Pushpa 2: The Rule</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="manashankaravaraprasad.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.WwO20ED0k5Kf95xP-U1x3gHaLH?pid=Api&P=0&h=180">
+                    <div class="card-info">
+                        <h3>Mana Shankara Vara Prasad</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="amaran.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/original/mgry9jfA4l8dNP6pBAptDA1ogRm.jpg">
+                    <div class="card-info">
+                        <h3>Amaran</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="sonofsathyamurthy.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.VQXTE1rzOa-EIdvaVX5zMQHaLH?pid=Api&P=0&h=180">
+                    <div class="card-info">
+                        <h3>Son of Sathyamurthy</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="narinarinadumamurari.html" class="movie-link">
+                <div class="movie-card">
+                    <img src="https://m.media-amazon.com/images/M/MV5BNGQ2ZWUwMWMtZDI2ZS00NTA0LWI1MTMtNDJjZjczN2U5MTU1XkEyXkFqcGc@._V1_.jpg">
+                    <div class="card-info">
+                        <h3>Nari Nari Naduma Murari</h3>
+                        <p>⭐ 5.0</p>
+                    </div>
+                </div>
+            </a>
+        </section>
+
+        <div id="noResults">No movies found matching your search.</div>
+    </div>
+
+    <script>
+        const searchInput = document.getElementById('movieSearch');
+        const movieLinks = document.querySelectorAll('.movie-link');
+        const noResults = document.getElementById('noResults');
+
+        searchInput.addEventListener('input', function() {
+            const filter = searchInput.value.toLowerCase();
+            let visibleCount = 0;
+
+            movieLinks.forEach(link => {
+                const title = link.querySelector('h3').textContent.toLowerCase();
+                
+                if (title.includes(filter)) {
+                    link.style.display = ""; // Show
+                    visibleCount++;
+                } else {
+                    link.style.display = "none"; // Hide
+                }
+            });
+
+            // Show "No Results" message if nothing is visible
+            if (visibleCount === 0) {
+                noResults.style.display = "block";
+            } else {
+                noResults.style.display = "none";
+            }
+        });
+    </script>
+</body>
+</html>

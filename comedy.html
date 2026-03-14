@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Action & Comedy Movies</title>
+    <style>
+        
+        body {
+            margin: 0;
+            display: flex;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #050505;
+            color: white;
+            /* Allow the whole body to scroll if needed */ 
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 130px; 
+            background-color: #111;
+            padding: 20px;
+            /* This keeps the sidebar fixed while you scroll movies */
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            border-right: 1px solid #222;
+        }
+
+        header h2 {
+            font-size: 18px;
+            color: #ff9800;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            display: block;
+            color: #ccc;
+            text-decoration: none;
+            padding: 12px 0;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff9800;
+            padding-left: 5px;
+        }
+
+        .main-content {
+            flex: 1; 
+            padding: 30px;
+            /* This ensures the scrollbar appears on the right */
+            min-height: 100vh;
+        }
+
+        .movie-container {
+            display: grid;
+            /* INCREASED: Changed 120px to 180px for larger cards */
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 25px;
+            padding-bottom: 50px;
+        }
+
+        .movie-card {
+            background-color: #111;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, border-color 0.3s;
+            text-decoration: none;
+        }
+
+        /* Hover effect to make it feel premium */
+        .movie-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff9800;
+        }
+
+        .movie-card img {
+            width: 100%;
+            /* INCREASED: Adjusted height for a cinematic poster look */
+            height: 270px;
+            object-fit: cover;
+        }
+
+        .card-info {
+            padding: 12px;
+            background: linear-gradient(to top, #000, transparent);
+        }
+
+        .movie-card h3 {
+            font-size: 14px;
+            margin: 0 0 5px 0;
+            color: #eee;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .movie-card p {
+            font-size: 13px;
+            margin: 0;
+            color: #ff9800;
+            font-weight: bold;
+        }
+
+        /* Removes the default underline from the <a> tags around cards */
+        .movie-container a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>🎬 Cinema</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="action.html" style="color:white; font-weight:bold;">Action</a>
+            <a href="comedy.html">Comedy</a>
+            <a href="horror.html">Horror</a>
+        </nav>
+    </header>
+
+<div class="main-content">
+    <h3 class="category-title"> Best of Comedy</h3>
+    <section class="movie-container">
+        
+        <a href="jathirathnalu.html">
+            <div class="movie-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.JwJ2bY4dFzEkhBAx_zfCnQHaLH?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Jathi Ratnalu</h3>
+                    <p>4.2</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="djtillu.html">
+            <div class="movie-card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.A6i-3IUw7h-MRcFQsj6_WgHaLH?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>DJ Tillu</h3>
+                    <p>4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="mad.html">
+            <div class="movie-card">
+                <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/mad-2023-et00370942-1695798072.jpg">
+                <div class="card-info">
+                    <h3>Mad</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="sankranthikivasthunam.html">
+            <div class="movie-card">
+                <img src="https://www.cinejosh.com/newsimg/newsmainimg/venkatesh-sankranthiki-vasthunnam-first-look-unveiled_b_0111241134.jpg">
+                <div class="card-info">
+                    <h3>Sankrathiki Vasthunam</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="anaganagaokaraju.html">
+            <div class="movie-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.7w9KETlnpMjff2R448YstwHaKe?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Anaganaga Oka Raju</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="mathuvadalara2.html">
+            <div class="movie-card">
+                <img src="https://assets.voxcinemas.com/posters/P_HO00011469_1725544008582.jpg">
+                <div class="card-info">
+                    <h3>Mathu Vadalara 2</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="venky.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BMzNlZDY2NzItODBhYi00MDE0LTgyYmEtNjU4NzMwZTdkOGY2XkEyXkFqcGc@._V1_QL75_UY281_CR47,0,190,281_.jpg">
+                <div class="card-info">
+                    <h3>Venky</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="ready.html">
+            <div class="movie-card">
+                <img src="https://images.ottplay.com/images/Ready_2008_movie_photo_3.jpg">
+                <div class="card-info">
+                    <h3>Ready</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="mithramandali.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BMmI0MmU4ZTktMWM3OS00OGYzLTkzOTktZjJiOTc1NzU4YjI5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+                <div class="card-info">
+                    <h3>Mithra Mandali</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="f2.html">
+            <div class="movie-card">
+                <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/f2-et00073063-26-03-2018-12-15-44.jpg">
+                <div class="card-info">
+                    <h3>F2: Fun and Frustration</h3>
+                    <p>4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="eenagaranikiemaindhi.html">
+            <div class="movie-card">
+                <img src="https://images.plex.tv/photo?size=medium-360&scale=1&url=https:%2F%2Fmetadata-static.plex.tv%2F1%2Fgracenote%2F154177ae03004caa0415ed48350b4bf9.jpg">
+                <div class="card-info">
+                    <h3>Ee Nagaraniki Emaindhi</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="marutinagarsubramanyam.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BZDkyZjc1ZmMtZjRkZS00NzY5LWJmNTUtMDRlMGIzNWM3NWIyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+                <div class="card-info">
+                    <h3>Maruti Nagar Subramanyam </h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="f3.html">
+            <div class="movie-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.kwWGuQJHPXT8MCXaED7e8wHaKg?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>F3: Fun and Frustration</h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+        <a href="bhalebhalemagadivoy.html">
+            <div class="movie-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.sI2P5yUu9jMQFNj7ekxM8QHaKf?pid=Api&P=0&h=180">
+                <div class="card-info">
+                    <h3>Bhale Bhale Magadivoy </h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+         <a href="rajathegreat.html">
+            <div class="movie-card">
+                <img src="https://images-na.ssl-images-amazon.com/images/S/pv-target-images/2c32b5227f5903f9eecc813721dec04707111fe88d5bbc42200d63190ed56a7f._RI_TTW_.jpg">
+                <div class="card-info">
+                    <h3>Raja The Great </h3>
+                    <p> 4.4</p>
+                </div>
+            </div>
+        </a>
+
+         <a href="littlehearts.html">
+            <div class="movie-card">
+                <img src="https://m.media-amazon.com/images/M/MV5BZTBjZGMyNDQtNmIzYi00NDczLThiYmUtYjkxNTRjYWVjYWE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg">
+                <div class="card-info">
+                    <h3>Little hearts</h3>
+                    <p>4.4</p>
+                </div>
+            </div>
+        </a>
+
+    </section>
+</div>
+</body>
+</html>
